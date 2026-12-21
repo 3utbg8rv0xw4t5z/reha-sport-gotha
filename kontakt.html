@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Reha-Sport-Zentrum Gotha e. V.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html#top" class="brand" aria-label="Reha-Sport-Zentrum Gotha Startseite">
+                <img src="assets/images/logo-rsz.jpg" alt="Reha-Sport-Zentrum Gotha Logo">
+            </a>
+
+            <nav id="main-nav" aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="index.html#leistungen">Leistungen</a></li>
+                    <li><a href="index.html#rehasport">Rehasport</a></li>
+                    <li><a href="index.html#kurse">Kursplan</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-mobile-actions">
+                <a href="index.html#kurse" class="btn-cta tablet-cta">Kursplan ansehen</a>
+                <button type="button" class="nav-toggle" aria-expanded="false" aria-pressed="false"
+                    aria-controls="main-nav" aria-label="Menü öffnen">
+                    <span class="burger-box" aria-hidden="true">
+                        <span class="burger-line"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="contact-page">
+            <div class="container">
+                <div class="contact-header">
+                    <h1>Kontakt &amp; Anfrage</h1>
+                    <p>
+                        Schreiben Sie uns gerne eine Nachricht – zum Beispiel zu Rehasport-Verordnungen,
+                        Vereinssport oder freien Kursplätzen.
+                    </p>
+
+                    <div class="contact-quick-bar" aria-label="Direkte Kontaktmöglichkeiten">
+                        <a href="tel:036213506150" class="contact-quick-item">
+                            <span>Telefon</span>
+                            <strong>03621 3506150</strong>
+                        </a>
+                        <a href="mailto:<!-- TODO: Vereins-E-Mail ergänzen -->" class="contact-quick-item">
+                            <span>E-Mail</span>
+                            <strong>info@rehasport-gotha.de</strong>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form contact-form--centered" action="#" method="post" novalidate>
+                    <div class="hp-field" aria-hidden="true">
+                        <label for="website">Website</label>
+                        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="name">Name *</label>
+                        <input id="name" name="name" type="text" required minlength="2" maxlength="60"
+                            autocomplete="name">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">E-Mail *</label>
+                        <input id="email" name="email" type="email" required maxlength="120" autocomplete="email">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Telefon (optional)</label>
+                        <input id="phone" name="phone" type="tel" maxlength="25" autocomplete="tel">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="topic">Anliegen</label>
+                        <select id="topic" name="topic">
+                            <option value="rehasport">Rehasport / Verordnung</option>
+                            <option value="vereinssport">Vereinssport &amp; Kurse</option>
+                            <option value="einzeltherapie">Einzeltherapie</option>
+                            <option value="oeffnungszeiten">Öffnungszeiten &amp; Feiertage</option>
+                            <option value="sonstiges">Sonstiges</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Nachricht *</label>
+                        <textarea id="message" name="message" rows="5" required minlength="10"
+                            maxlength="1500"></textarea>
+                    </div>
+
+                    <label class="form-check">
+                        <input type="checkbox" name="privacy" required>
+                        <span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> zur Kenntnis
+                            genommen.</span>
+                    </label>
+
+                    <button type="submit" class="btn-cta" disabled>Nachricht senden</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="opening-hours-section" aria-labelledby="opening-hours-heading">
+            <div class="container">
+                <div class="opening-hours-inner">
+                    <h2 id="opening-hours-heading">Unsere Öffnungszeiten</h2>
+                    <p class="opening-hours-lead">
+                        Reguläre Trainings- und Erreichbarkeitszeiten im Überblick. Für Anfahrt und
+                        Adresse nutzen Sie gerne unseren Footer.
+                    </p>
+
+                    <dl class="opening-hours-list">
+                        <div>
+                            <dt>Montag – Donnerstag</dt>
+                            <dd>08:00 – 20:00 Uhr</dd>
+                        </div>
+                        <div>
+                            <dt>Freitag</dt>
+                            <dd>08:00 – 18:00 Uhr</dd>
+                        </div>
+                        <div>
+                            <dt>Samstag</dt>
+                            <dd>08:00 – 12:00 Uhr</dd>
+                        </div>
+                        <div>
+                            <dt>Sonntag</dt>
+                            <dd>Geschlossen</dd>
+                        </div>
+                    </dl>
+
+                    <p class="holiday-note">
+                        <strong>Hinweis zu Feiertagen &amp; Sonderzeiten:</strong>
+                        An gesetzlichen Feiertagen sowie zwischen den Jahren können abweichende Zeiten gelten.
+                        Bei Fragen dazu gerne „Öffnungszeiten &amp; Feiertage“ im Formular wählen.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner" aria-label="Kursplan entdecken">
+            <div class="container">
+                <div class="cta-banner-box">
+                    <h2>Welcher Kurs passt zu Ihrem Alltag?</h2>
+                    <p>
+                        Entdecken Sie unsere aktuellen Zeiten für Rehasport, Wirbelsäulengymnastik,
+                        Ganzkörpertraining und Vereinssport – übersichtlich auf einen Blick.
+                    </p>
+                    <a href="index.html#kurse" class="btn-cta">Kursplan ansehen</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <a href="index.html#top" aria-label="Zur Startseite nach oben">
+                        <img src="assets/images/logo-rsz.jpg" alt="Reha-Sport-Zentrum Gotha Logo">
+                    </a>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Anfahrt &amp; Kontakt</h3>
+                    <p>Oskar-Gründler-Str. 2,</p>
+                    <p>99867 Gotha</p>
+                    <p>Tel.: 03621 3506150</p>
+                </div>
+
+                <nav class="footer-legal" aria-label="Footer-Navigation">
+                    <a href="kontakt.html">Kontakt</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2027 Reha-Sport-Zentrum Gotha e. V.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
